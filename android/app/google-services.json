@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "733862787905",
+    "project_id": "footballapp-ba964",
+    "storage_bucket": "footballapp-ba964.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733862787905:android:07914103a45bac73eebfc0",
+        "android_client_info": {
+          "package_name": "com.mohamedahmed.football.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "733862787905-m0qr4e1cshnsi081rkjb1apbf4eu38ri.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mohamedahmed.football.app",
+            "certificate_hash": "f021c3ee660be9b28f3c23cecf2d5c96c1a684df"
+          }
+        },
+        {
+          "client_id": "733862787905-e24qlb0ssochg8sn2peamccmv6pkmoco.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6OTEqI77cceuoEUBSOrhK0MaFXw_JwB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "733862787905-e24qlb0ssochg8sn2peamccmv6pkmoco.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
